@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>SCO 입시 브리핑 — 2026-11-30</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,'Pretendard','Apple SD Gothic Neo',sans-serif;background:#f4f6fa;color:#1a1a1a;line-height:1.6;padding:20px}
+.wrap{max-width:980px;margin:0 auto}
+.header{background:linear-gradient(135deg,#0b1e3f 0%,#1a3a6b 100%);color:#fff;padding:36px 28px;border-radius:14px}
+.header h1{font-size:28px;font-weight:800}
+.header .sub{margin-top:6px;font-size:14px;opacity:.92}
+.hero{background:#fff7ed;border-left:6px solid #f97316;padding:20px 22px;border-radius:10px;margin-top:18px}
+.hero h2{font-size:18px;color:#9a3412}
+.pick{background:#ecfdf5;border:1px solid #6ee7b7;border-radius:12px;padding:18px 22px;margin-top:18px}
+.pick h3{color:#065f46;font-size:15px}
+.card{background:#fff;border-radius:14px;box-shadow:0 4px 14px rgba(0,0,0,.06);padding:26px;margin-top:22px;border-top:5px solid #3b82f6}
+.card.urgent{border-top-color:#dc2626}.card.important{border-top-color:#f59e0b}.card.note{border-top-color:#6b7280}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.badge{font-size:11px;padding:4px 10px;border-radius:999px;font-weight:700}
+.b-urgent{background:#fef2f2;color:#b91c1c}.b-important{background:#fffbeb;color:#b45309}.b-note{background:#f3f4f6;color:#374151}
+.b-cat{background:#eff6ff;color:#1d4ed8}.b-year{background:#f0fdf4;color:#15803d}.b-tgt{background:#fdf4ff;color:#a21caf}
+.card h2{font-size:20px;font-weight:800;color:#111827}
+.source{font-size:12px;color:#6b7280;margin-top:4px}.source a{color:#3b82f6;text-decoration:none}
+.parent-link{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;padding:10px 12px;background:#f0fdf4;border:1px dashed #86efac;border-radius:8px;align-items:center}
+.pl-lbl{font-size:11px;color:#065f46;font-weight:800;letter-spacing:.5px;margin-right:4px}
+.pl-btn{background:#059669;color:#fff;border:none;padding:8px 14px;border-radius:6px;font-size:12px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block;font-family:inherit}
+.pl-btn:hover{background:#047857}
+.pl-copy{background:#0284c7}.pl-copy:hover{background:#0369a1}
+.pl-copyfull{background:#d97706}.pl-copyfull:hover{background:#b45309}
+.sum1{margin-top:14px;font-size:15px;color:#1f2937}
+.block{margin-top:14px;font-size:14px}.block ul{margin-top:6px;padding-left:22px}.block li{margin:3px 0}
+.myth{margin-top:14px;background:#fff7ed;border-left:4px solid #f59e0b;padding:14px 16px;border-radius:8px}
+.myth .q{font-weight:700;color:#9a3412}.myth .a{margin-top:6px;color:#7c2d12}
+.katok{margin-top:14px;background:#fef9c3;border-left:4px solid #eab308;padding:16px;border-radius:8px}
+.katok .l{font-size:11px;color:#854d0e;font-weight:700;letter-spacing:1px}
+.katok p{margin-top:6px;font-size:14px;color:#3f3f00;white-space:pre-wrap}
+.titles{margin-top:14px;background:#eff6ff;border-left:4px solid #3b82f6;padding:14px 16px;border-radius:8px}
+.titles .l{font-size:11px;color:#1d4ed8;font-weight:700;letter-spacing:1px}
+.titles ul{margin-top:6px;padding-left:18px}.titles li{color:#1e3a8a;margin:2px 0}
+.sco{margin-top:14px;background:#111827;color:#f9fafb;padding:14px 16px;border-radius:8px}
+.sco .l{font-size:11px;color:#9ca3af;font-weight:700;letter-spacing:1px}.sco p{margin-top:6px;color:#e5e7eb}
+.make-bar{background:linear-gradient(135deg,#7c2d12 0%,#b91c1c 100%);border-radius:10px;padding:14px 18px;margin-top:18px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.make-bar .lbl{color:white;font-size:12px;font-weight:800;letter-spacing:.5px;margin-right:6px}
+.make-btn{background:white;color:#7c2d12;border:none;padding:9px 14px;border-radius:7px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit}
+.make-btn:hover{background:#fef2f2}.make-btn.full{background:#fbbf24;color:#78350f}.make-btn.parent{background:#16a34a;color:white}
+.ft{text-align:center;color:#9ca3af;font-size:12px;margin-top:30px;padding:20px}
+</style></head><body>
+<canvas id="sco-export-canvas" width="1080" height="1350" style="display:none"></canvas>
+<div class="wrap">
+<div class="header"><h1>📅 SCO 입시 브리핑</h1><div class="sub">2026-11-30 (월) · 스코랩스(SCO Labs) 입시정보팀</div></div>
+<div class="hero"><h2>🔥 2028 대입 5등급제 첫 적용 고2 성적 발표, 특목·자사고 A등급 일반고 2배 충격</h2></div>
+<div class="pick"><h3>💡 학부모 즉시 발송 추천</h3><p>5등급제 첫 적용한 고2 절대평가 보니…특목·자사고 A비율, 일반고 2배</p></div>
+
+<div class="card urgent" id="card-1">
+  <div class="badges">
+    <span class="badge b-urgent">긴급</span>
+    <span class="badge b-year">2028학년도</span>
+    <span class="badge b-tgt">고1/고2/학부모</span>
+    <span class="badge b-cat">내신</span> <span class="badge b-cat">고교학점제</span> <span class="badge b-cat">학생부</span>
+  </div>
+  <h2>1. 5등급제 첫 적용한 고2 절대평가 보니…특목·자사고 A비율, 일반고 2배</h2>
+  <div class="source">미주중앙일보 · 2026-11-29 · <a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUSHk4WUV3cElXZTZTWjlCUnEweEZlNjdrdy0yWU5lbWdZTUdpcHNUMUFyZ3BlT3VMdlVaangzV25Od2xOSVVsTWNCQWJEU3gyX0lZeGhuNnJnQmt6T0hfcFNn?oc=5" target="_blank">원문</a></div>
+  <div class="parent-link">
+    <span class="pl-lbl">🎯 학부모 링크</span>
+    <a href="/p/2026-11-30-1.html" target="_blank" class="pl-btn">👀 미리보기</a>
+    <button class="pl-btn pl-copy" data-url="https://sco-daily.netlify.app/p/2026-11-30-1.html" onclick="copyParentUrl(this)">🔗 링크 복사</button>
+    <button class="pl-btn pl-copyfull" data-url="https://sco-daily.netlify.app/p/2026-11-30-1.html" data-title="5등급제 첫 적용한 고2 절대평가 보니…특목·자사고 A비율, 일반고 2배" onclick="copyParentFullMsg(this)">📱 카톡 발송문</button>
+  </div>
+  <p class="sum1">2028 대입부터 적용되는 5등급 절대평가에서 특목·자사고 A등급 비율이 일반고의 2배로 나타나 고교 간 격차 우려 현실화</p>
+  <div class="block"><b>📌 무엇이 바뀌었나</b><ul><li>5등급 절대평가, 고교 간 격차 가시화: 특목·자사고 A등급 비율 일반고의 2배. 같은 A등급이라도 학교 유형에 따라 경쟁력 차이 발생. 대학의 고교 프로필 평가 강화 예상.</li><li>선택과목 전략이 대입 당락 좌우: 고교학점제 시행으로 어떤 과목을 선택하느냐가 A등급 획득 가능성 결정. 단순 쉬운 과목 선택보다 전공 연계성과 난이도 밸런스 고려 필수.</li></ul></div>
+  <div class="myth"><div class="q">❓ 우리 아이 일반고인데 A등급 받으면 특목고 A랑 똑같은 거 아닌가요?</div><div class="a">→ 아닙니다. 같은 A등급이라도 대학은 고교 프로필(이수자 수, 평균 등급 비율 등)을 함께 평가합니다. 특목·자사고는 A등급 비율이 높아 상대적으로 A의 가치가 다르게 평가될 수 있습니다. 일반고에서는 선택과목 전략과 세특 차별화가 더욱 중요해졌습니다.</div></div>
+  <div class="katok"><div class="l">📱 학부모 카톡문</div><p>[SCO 긴급 브리핑]
+
+2028 대입부터 적용되는 5등급제 첫 성적 발표 결과,
+특목·자사고 A등급 비율이 일반고의 2배로 나타났습니다.
+
+같은 A등급이라도 고교 프로필에 따라
+대학 평가가 달라질 수 있습니다.
+
+지금 고1은 2학년 선택과목 확정 전
+전공 연계성과 성취도 분포를 반드시 점검하세요.
+
+스코랩스가 1:1 맞춤 선택과목 전략을 제시합니다.
+
+📞 상담 신청: [링크]</p></div>
+  <div class="titles"><div class="l">📰 카드뉴스 제목</div><ul><li>5등급제 첫 성적 발표, 충격적인 결과</li><li>특목·자사고 A등급 일반고의 2배</li><li>같은 A등급, 왜 평가가 다를까?</li><li>고교 프로필이 대입 당락 좌우</li><li>선택과목 전략, 지금 점검하세요</li><li>일반고 학생 세특 차별화 필수</li><li>12월, 2학년 과목 선택 최종 점검</li><li>스코랩스 1:1 맞춤 전략 상담</li></ul></div>
+  <div class="sco"><div class="l">💡 SCO 관점</div><p>5등급제 첫 적용 결과는 고교학점제 시대 '선택과목 전략'의 중요성을 입증합니다. 스코랩스는 단순 성적 관리가 아닌 전공 연계 과목 선택, 세특 완성도, 고교 프로필 분석을 통합한 맞춤형 학습관리로 2028 대입을 대비합니다. 지금 고1은 12월 선택과목 확정 전 반드시 전문가 점검을 받아야 합니다.</p></div>
+  <div class="make-bar">
+    <span class="lbl">⚡ 자동 콘텐츠 제작</span>
+    <button class="make-btn full" onclick="makeContent(1,'full')">🚀 풀패키지</button>
+    <button class="make-btn" onclick="makeContent(1,'cards')">📸 카드뉴스</button>
+    <button class="make-btn" onclick="makeContent(1,'blog')">✍️ 블로그</button>
+    <button class="make-btn" onclick="makeContent(1,'captions')">💬 캡션</button>
+    <button class="make-btn" onclick="makeContent(1,'grades')">👨‍👩‍👧 학년별</button>
+    <button class="make-btn parent" onclick="makeContent(1,'parent')">📲 학부모 발송용</button>
+  </div>
+</div>
+<div class="card important" id="card-2">
+  <div class="badges">
+    <span class="badge b-important">중요</span>
+    <span class="badge b-year">2028학년도</span>
+    <span class="badge b-tgt">고1/고2/학부모</span>
+    <span class="badge b-cat">수능</span> <span class="badge b-cat">입시전략</span> <span class="badge b-cat">지역교육</span>
+  </div>
+  <h2>2. 강남구, '2028 수능' 대비 입시설명회 개최…맞춤형 입시전략 제시</h2>
+  <div class="source">강남포스트 · 2026-11-29 · <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YVlZjSTA1TndWeUEwM3FIdVczdmR6X2Y3YXQ0aE9FSnAtSVJ1LWF2Vm5oWGdsdk51eWV2MXVGRjVSb0owaWhxejZuYmx0ZUM0Rk1TazF5akhmRFZjSlBzU0ZfcXd3UQ?oc=5" target="_blank">원문</a></div>
+  <div class="parent-link">
+    <span class="pl-lbl">🎯 학부모 링크</span>
+    <a href="/p/2026-11-30-2.html" target="_blank" class="pl-btn">👀 미리보기</a>
+    <button class="pl-btn pl-copy" data-url="https://sco-daily.netlify.app/p/2026-11-30-2.html" onclick="copyParentUrl(this)">🔗 링크 복사</button>
+    <button class="pl-btn pl-copyfull" data-url="https://sco-daily.netlify.app/p/2026-11-30-2.html" data-title="강남구, '2028 수능' 대비 입시설명회 개최…맞춤형 입시전략 제시" onclick="copyParentFullMsg(this)">📱 카톡 발송문</button>
+  </div>
+  <p class="sum1">강남구가 2028 수능 대비 입시설명회를 개최하며 고교학점제와 5등급제 등 변화하는 입시 환경에 맞춘 지역 맞춤형 전략 제시</p>
+  <div class="block"><b>📌 무엇이 바뀌었나</b><ul><li>지자체 주도 입시 지원 강화: 강남구 등 교육특구 지자체들이 2028 대입 대비 입시설명회 및 컨설팅 프로그램 확대. 지역별 교육 인프라 격차 대응 움직임.</li><li>2028 수능 변화 지역별 대응 전략: 통합사회·과학, 수학 선택과목 변화 등 2028 수능 개편에 맞춘 지역별 맞춤 전략. 학교와 학원, 지자체 협력 모델 주목.</li></ul></div>
+  <div class="myth"><div class="q">❓ 입시설명회는 학원에서 듣는 게 더 정확한 거 아닌가요?</div><div class="a">→ 지자체 주관 입시설명회는 학원과 달리 공신력 있는 데이터와 지역 맞춤 정보를 제공합니다. 특히 2028 대입처럼 큰 변화가 있을 때는 정부·교육청 발표 내용을 정확히 해석한 공적 정보가 중요합니다. 학원 설명회와 병행하면 더 균형 잡힌 전략 수립이 가능합니다.</div></div>
+  <div class="katok"><div class="l">📱 학부모 카톡문</div><p>[SCO 입시 브리핑]
+
+강남구가 2028 수능 대비 입시설명회를 개최했습니다.
+
+지자체 주도 입시 지원이 확대되고 있지만,
+지역에 따라 정보 격차가 발생할 수 있습니다.
+
+2028 수능 개편 핵심 내용:
+- 통합사회·과학 도입
+- 수학 선택과목 변화
+
+우리 아이에게 맞는 전략,
+스코랩스에서 1:1 맞춤 설명 들으세요.
+
+📞 상담 신청: [링크]</p></div>
+  <div class="titles"><div class="l">📰 카드뉴스 제목</div><ul><li>강남구, 2028 수능 대비 설명회 개최</li><li>지자체 주도 입시 지원 확대</li><li>2028 수능 개편 핵심 내용</li><li>통합사회·과학 도입, 수학 변화</li><li>지역별 정보 격차 주의</li><li>공적 정보와 학원 정보 교차 검증</li><li>우리 지역 대응 전략 확인하기</li><li>스코랩스 1:1 맞춤 설명 신청</li></ul></div>
+  <div class="sco"><div class="l">💡 SCO 관점</div><p>지자체 주도 입시설명회는 2028 대입 변화에 대한 공신력 있는 정보를 제공하지만, 지역 간 격차가 발생할 수 있습니다. 스코랩스는 공적 정보와 현장 데이터를 통합 분석해 개별 학생 맞춤 전략을 제시합니다. 단순 설명회 참석을 넘어 실질적 액션 플랜이 필요합니다.</p></div>
+  <div class="make-bar">
+    <span class="lbl">⚡ 자동 콘텐츠 제작</span>
+    <button class="make-btn full" onclick="makeContent(2,'full')">🚀 풀패키지</button>
+    <button class="make-btn" onclick="makeContent(2,'cards')">📸 카드뉴스</button>
+    <button class="make-btn" onclick="makeContent(2,'blog')">✍️ 블로그</button>
+    <button class="make-btn" onclick="makeContent(2,'captions')">💬 캡션</button>
+    <button class="make-btn" onclick="makeContent(2,'grades')">👨‍👩‍👧 학년별</button>
+    <button class="make-btn parent" onclick="makeContent(2,'parent')">📲 학부모 발송용</button>
+  </div>
+</div>
+<div class="card important" id="card-3">
+  <div class="badges">
+    <span class="badge b-important">중요</span>
+    <span class="badge b-year">2028학년도</span>
+    <span class="badge b-tgt">고1/고2/학부모</span>
+    <span class="badge b-cat">고교학점제</span> <span class="badge b-cat">선택과목</span> <span class="badge b-cat">학생부</span>
+  </div>
+  <h2>3. [고교학점제] 수강신청 끝났는데 진로가 바뀌었다…고2 선택과목, 대학은 어떻게 볼까</h2>
+  <div class="source">교육을 비추다 · 2026-11-29 · <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vMC1hZ2Zvc1ZGaTcyM3h6QmdlSW44TkhnM05CUHl5cl92RUh4U1hyRi03NHlBLXlFYTBpWE53cDhHZnZaVEVzV2ZIYk4wRXltNGx6T19lT3ZPTWxqU0NKU3c4MlltZw?oc=5" target="_blank">원문</a></div>
+  <div class="parent-link">
+    <span class="pl-lbl">🎯 학부모 링크</span>
+    <a href="/p/2026-11-30-3.html" target="_blank" class="pl-btn">👀 미리보기</a>
+    <button class="pl-btn pl-copy" data-url="https://sco-daily.netlify.app/p/2026-11-30-3.html" onclick="copyParentUrl(this)">🔗 링크 복사</button>
+    <button class="pl-btn pl-copyfull" data-url="https://sco-daily.netlify.app/p/2026-11-30-3.html" data-title="[고교학점제] 수강신청 끝났는데 진로가 바뀌었다…고2 선택과목, 대학은 어떻게 볼까" onclick="copyParentFullMsg(this)">📱 카톡 발송문</button>
+  </div>
+  <p class="sum1">고교학점제 시행으로 선택과목 신청 후 진로가 바뀐 경우 대학이 어떻게 평가하는지, 대응 전략은 무엇인지 현장 사례 중심 분석</p>
+  <div class="block"><b>📌 무엇이 바뀌었나</b><ul><li>진로 변경, 대학은 일관성보다 성장 평가: 대학은 선택과목 일관성보다 진로 변경 과정에서의 고민과 성장 스토리를 주목. 세특에 변경 이유와 새 목표 연계 활동 기록 필수.</li><li>선택과목 변경 시 세특 전략이 핵심: 과목 자체보다 그 과목을 통해 무엇을 배우고 성장했는지가 중요. 진로 변경 후에도 기존 과목 활동을 새 전공과 연결하는 세특 작성 가능.</li></ul></div>
+  <div class="myth"><div class="q">❓ 진로가 바뀌면 선택과목도 다 바꿔야 하는 거 아닌가요?</div><div class="a">→ 아닙니다. 대학은 선택과목의 일관성보다 그 과목에서 보여준 학습 태도와 성장을 평가합니다. 진로가 바뀌었다면 세특에서 '왜 바뀌었는지, 어떤 고민을 했는지, 새 목표와 어떻게 연결되는지'를 설득력 있게 보여주는 것이 핵심입니다. 과목 변경보다 스토리 연결이 중요합니다.</div></div>
+  <div class="katok"><div class="l">📱 학부모 카톡문</div><p>[SCO 고민 해결]
+
+고2 선택과목 신청 끝났는데 진로가 바뀌었다면?
+
+걱정 마세요.
+대학은 일관성보다 '성장 스토리'를 봅니다.
+
+핵심 전략:
+1. 세특에 진로 변경 이유 솔직하게 기록
+2. 기존 과목 활동도 새 전공과 연결
+3. 3학년 선택과목은 새 진로에 맞춰 재설계
+
+스코랩스가 맞춤형 세특 연결 전략 제시합니다.
+
+📞 상담 신청: [링크]</p></div>
+  <div class="titles"><div class="l">📰 카드뉴스 제목</div><ul><li>선택과목 신청 후 진로 변경, 어쩌죠?</li><li>대학은 일관성보다 성장 평가</li><li>진로 변경, 대학은 이렇게 본다</li><li>세특에 변경 이유와 고민 기록</li><li>기존 과목도 새 전공과 연결 가능</li><li>3학년 선택과목 재설계 전략</li><li>진로 변경을 성장 스토리로</li><li>스코랩스 1:1 세특 연결 컨설팅</li></ul></div>
+  <div class="sco"><div class="l">💡 SCO 관점</div><p>고교학점제 시대 진로 변경은 위기가 아닌 기회입니다. 스코랩스는 단순 과목 변경이 아닌 세특 스토리 연결 전략으로 진로 변경을 오히려 성장의 증거로 만듭니다. '학이 아닌 습, 성적이 아닌 완성도'의 철학으로 개별 맞춤 컨설팅을 제공합니다.</p></div>
+  <div class="make-bar">
+    <span class="lbl">⚡ 자동 콘텐츠 제작</span>
+    <button class="make-btn full" onclick="makeContent(3,'full')">🚀 풀패키지</button>
+    <button class="make-btn" onclick="makeContent(3,'cards')">📸 카드뉴스</button>
+    <button class="make-btn" onclick="makeContent(3,'blog')">✍️ 블로그</button>
+    <button class="make-btn" onclick="makeContent(3,'captions')">💬 캡션</button>
+    <button class="make-btn" onclick="makeContent(3,'grades')">👨‍👩‍👧 학년별</button>
+    <button class="make-btn parent" onclick="makeContent(3,'parent')">📲 학부모 발송용</button>
+  </div>
+</div>
+<div class="ft">SCO LABS · 학이 아닌 습 · 매일 오전 11시 자동 생성 (서버)</div>
+</div>
+<script>
+const ARTICLES = {"1": {"id": 1, "priority": "긴급", "title": "5등급제 첫 적용한 고2 절대평가 보니…특목·자사고 A비율, 일반고 2배", "shortTitle": "5등급제특목자사고A등급일반고2배", "source": "미주중앙일보", "date": "2026-11-29", "year": "2028학년도", "target": "고1/고2/학부모", "areas": ["내신", "고교학점제", "학생부"], "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUSHk4WUV3cElXZTZTWjlCUnEweEZlNjdrdy0yWU5lbWdZTUdpcHNUMUFyZ3BlT3VMdlVaangzV25Od2xOSVVsTWNCQWJEU3gyX0lZeGhuNnJnQmt6T0hfcFNn?oc=5", "hookBig": "2028 대입부터 적용되는 5등급제,<br>특목·자사고 A등급 비율이 일반고의 2배!<br>고교 간 격차가 내신에 그대로 드러났습니다.<br>지금 고1, 선택과목 전략이 대입을 좌우합니다.", "hookLabel": "📢 고1 학부모 긴급", "summary1": "2028 대입부터 적용되는 5등급 절대평가에서 특목·자사고 A등급 비율이 일반고의 2배로 나타나 고교 간 격차 우려 현실화", "changeA": {"label": "CHANGE 1", "title": "5등급 절대평가,<br>고교 간 격차 가시화", "desc": "특목·자사고 A등급 비율 일반고의 2배. 같은 A등급이라도 학교 유형에 따라 경쟁력 차이 발생. 대학의 고교 프로필 평가 강화 예상."}, "changeB": {"label": "CHANGE 2", "title": "선택과목 전략이<br>대입 당락 좌우", "desc": "고교학점제 시행으로 어떤 과목을 선택하느냐가 A등급 획득 가능성 결정. 단순 쉬운 과목 선택보다 전공 연계성과 난이도 밸런스 고려 필수."}, "mythQ": "우리 아이 일반고인데 A등급 받으면 특목고 A랑 똑같은 거 아닌가요?", "mythA": "아닙니다. 같은 A등급이라도 대학은 고교 프로필(이수자 수, 평균 등급 비율 등)을 함께 평가합니다. 특목·자사고는 A등급 비율이 높아 상대적으로 A의 가치가 다르게 평가될 수 있습니다. 일반고에서는 선택과목 전략과 세특 차별화가 더욱 중요해졌습니다.", "impacts": ["특목·자사고 A등급 비율 일반고 2배, 고교 프로필 평가 중요성 급증", "대학이 고교 유형별 성취도 분포를 비교 평가하는 근거 마련", "일반고 학생은 선택과목 난이도와 전공 연계성으로 차별화 필수", "고1부터 선택과목 로드맵 설계 없이는 불리한 내신 구조 고착화"], "actions": ["고1: 12월 중 2학년 선택과목 최종 확정 전 전공 연계 과목 재점검", "과목별 성취도 분포 데이터 확인 후 A등급 가능성 높은 과목 선택", "세특 차별화 전략 수립 - 단순 A등급보다 전공 적합성 강조 필수", "고교 프로필(이수자 수, 평균) 고려한 과목 조합 컨설팅 받기"], "ctaHook": "5등급제 첫 적용, 우리 아이 선택과목 전략 괜찮을까요? 지금 바로 스코 전문가와 1:1 점검 시작하세요.", "katok": "[SCO 긴급 브리핑]\n\n2028 대입부터 적용되는 5등급제 첫 성적 발표 결과,\n특목·자사고 A등급 비율이 일반고의 2배로 나타났습니다.\n\n같은 A등급이라도 고교 프로필에 따라\n대학 평가가 달라질 수 있습니다.\n\n지금 고1은 2학년 선택과목 확정 전\n전공 연계성과 성취도 분포를 반드시 점검하세요.\n\n스코랩스가 1:1 맞춤 선택과목 전략을 제시합니다.\n\n📞 상담 신청: [링크]", "sms": "[SCO] 5등급제 첫 성적 발표, 특목고 A등급 일반고 2배! 고1 선택과목 전략 긴급 점검 필요 →", "hashtags": ["5등급제", "2028대입", "고교학점제", "선택과목", "내신전략", "특목고", "자사고", "일반고", "고교프로필", "성취도분포", "A등급", "전공연계", "세특차별화", "고1학부모", "고2내신", "대입컨설팅", "스코랩스", "입시전략", "과목선택", "내신관리"], "counseling": ["어머님, 이번 5등급제 첫 성적 발표 보셨나요? 특목고와 일반고의 A등급 비율이 2배 차이가 났습니다. 같은 A라도 대학은 고교 프로필을 함께 보기 때문에 선택과목 전략이 정말 중요해졌어요.", "지금 고1이시면 2학년 선택과목 확정 전에 꼭 점검하셔야 합니다. 쉬운 과목만 선택하면 오히려 불리할 수 있어요. 전공 연계성과 과목별 성취도 분포를 함께 고려해야 합니다.", "일반고라면 세특 차별화가 더욱 중요합니다. A등급 받는 것도 중요하지만, 그 과목에서 어떤 활동과 성장을 보여줬는지가 대학 평가의 핵심입니다.", "스코에서는 학교별 과목 개설 현황, 성취도 분포 데이터를 기반으로 1:1 맞춤 선택과목 로드맵을 설계해드립니다. 12월 안에 최종 점검 꼭 받으세요.", "2028 대입은 '학이 아닌 습, 성적이 아닌 완성도'입니다. 단순 A등급이 아닌 전공 역량 증명이 핵심입니다. 지금 바로 시작하세요."], "card_titles": ["5등급제 첫 성적 발표, 충격적인 결과", "특목·자사고 A등급 일반고의 2배", "같은 A등급, 왜 평가가 다를까?", "고교 프로필이 대입 당락 좌우", "선택과목 전략, 지금 점검하세요", "일반고 학생 세특 차별화 필수", "12월, 2학년 과목 선택 최종 점검", "스코랩스 1:1 맞춤 전략 상담"], "sco_view": "5등급제 첫 적용 결과는 고교학점제 시대 '선택과목 전략'의 중요성을 입증합니다. 스코랩스는 단순 성적 관리가 아닌 전공 연계 과목 선택, 세특 완성도, 고교 프로필 분석을 통합한 맞춤형 학습관리로 2028 대입을 대비합니다. 지금 고1은 12월 선택과목 확정 전 반드시 전문가 점검을 받아야 합니다.", "blogTitle": "2028 대입 5등급제 첫 성적 발표 충격! 특목·자사고 A등급 일반고 2배, 고1 선택과목 전략 총정리", "blogSummary": "2028 대입부터 적용되는 5등급 절대평가 첫 성적에서 특목·자사고 A등급 비율이 일반고의 2배로 나타났습니다. 고교 프로필 평가가 중요해진 지금, 고1 선택과목 전략을 총정리합니다.", "grades": {"중3": {"katok": "[SCO 중3 학부모님]\n\n고교 선택 앞두신 중3,\n2028 대입 5등급제 첫 성적 발표 결과 꼭 보셔야 합니다.\n\n특목·자사고 A등급 비율이 일반고의 2배!\n고교 유형에 따라 내신 경쟁력이 달라집니다.\n\n고교 선택과 입학 후 선택과목 전략,\n지금부터 함께 준비하세요.\n\n스코랩스 중3 맞춤 상담 신청하기 →", "actions": ["고교 유형별 선택과목 개설 현황 및 성취도 분포 비교 분석", "목표 전공 연계 과목 개설 여부 확인 후 고교 선택", "입학 전 고교학점제 시스템 이해 및 3년 로드맵 설계"]}, "고1": {"katok": "[SCO 고1 긴급 브리핑]\n\n5등급제 첫 성적 발표,\n특목·자사고 A등급이 일반고의 2배!\n\n지금 2학년 선택과목 확정 앞두고 계시죠?\n쉬운 과목만 선택하면 오히려 불리합니다.\n\n전공 연계성 + 성취도 분포 + 세특 차별화\n3박자 맞춘 전략 필수!\n\n12월 안에 스코 1:1 점검 받으세요 →", "actions": ["2학년 선택과목 최종 확정 전 전공 연계 과목 재점검", "과목별 성취도 분포 데이터 확인 후 A등급 가능성 분석", "세특 차별화 전략 수립 - 1학년 활동 정리 및 2학년 계획"]}, "고2": {"katok": "[SCO 고2 학부모님]\n\n2028 대입 첫 적용 학년인 우리 아이,\n5등급제 성적 발표 결과 보셨나요?\n\n특목·자사고 A등급 비율 일반고 2배.\n지금부터라도 세특 차별화 전략 필수입니다.\n\n3학년 선택과목과 세특 완성도로\n대입 경쟁력 만드는 마지막 기회!\n\n스코 고2 맞춤 전략 상담 신청 →", "actions": ["현재 선택과목 성취도 분석 후 3학년 과목 조합 최적화", "2학년 세특 완성도 점검 - 전공 연계 활동 보완", "고교 프로필 고려한 학생부 차별화 전략 수립"]}, "고3": {"katok": "[SCO 고3 학부모님]\n\n5등급제 첫 성적 발표로\n2028 대입 방향성이 더욱 명확해졌습니다.\n\n내년 입시부터는 고교 프로필 평가 강화 예상.\n재수 고려 중이시라면 선택과목 재이수 전략도 필요합니다.\n\n정시 지원 전략과 함께\n2028 대입 대비 종합 컨설팅 받으세요.\n\n스코 고3 긴급 상담 신청 →", "actions": ["정시 지원 전략 최종 점검 - 수능 성적 기반 합격선 분석", "재수 고려 시 선택과목 재이수 필요 여부 판단", "2028 대입 변화 반영한 N수 로드맵 설계"]}}}, "2": {"id": 2, "priority": "중요", "title": "강남구, '2028 수능' 대비 입시설명회 개최…맞춤형 입시전략 제시", "shortTitle": "강남구2028수능대비입시설명회", "source": "강남포스트", "date": "2026-11-29", "year": "2028학년도", "target": "고1/고2/학부모", "areas": ["수능", "입시전략", "지역교육"], "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YVlZjSTA1TndWeUEwM3FIdVczdmR6X2Y3YXQ0aE9FSnAtSVJ1LWF2Vm5oWGdsdk51eWV2MXVGRjVSb0owaWhxejZuYmx0ZUM0Rk1TazF5akhmRFZjSlBzU0ZfcXd3UQ?oc=5", "hookBig": "강남구가 2028 수능 대비 입시설명회 개최!<br>교육특구 강남의 맞춤형 전략을 공개합니다.<br>변화하는 입시, 지역별 대응 전략이<br>대입 성패를 가를 수 있습니다.", "hookLabel": "📌 입시 트렌드", "summary1": "강남구가 2028 수능 대비 입시설명회를 개최하며 고교학점제와 5등급제 등 변화하는 입시 환경에 맞춘 지역 맞춤형 전략 제시", "changeA": {"label": "CHANGE 1", "title": "지자체 주도<br>입시 지원 강화", "desc": "강남구 등 교육특구 지자체들이 2028 대입 대비 입시설명회 및 컨설팅 프로그램 확대. 지역별 교육 인프라 격차 대응 움직임."}, "changeB": {"label": "CHANGE 2", "title": "2028 수능 변화<br>지역별 대응 전략", "desc": "통합사회·과학, 수학 선택과목 변화 등 2028 수능 개편에 맞춘 지역별 맞춤 전략. 학교와 학원, 지자체 협력 모델 주목."}, "mythQ": "입시설명회는 학원에서 듣는 게 더 정확한 거 아닌가요?", "mythA": "지자체 주관 입시설명회는 학원과 달리 공신력 있는 데이터와 지역 맞춤 정보를 제공합니다. 특히 2028 대입처럼 큰 변화가 있을 때는 정부·교육청 발표 내용을 정확히 해석한 공적 정보가 중요합니다. 학원 설명회와 병행하면 더 균형 잡힌 전략 수립이 가능합니다.", "impacts": ["지자체 주도 입시 지원 프로그램 확대로 지역별 교육 격차 대응 본격화", "2028 수능 개편 내용(통합사회·과학, 수학 선택과목 등) 지역별 해석 차이 발생 가능성", "강남 등 교육특구의 선제적 대응이 타 지역과의 정보 격차 심화 우려", "학원 중심 입시 정보에서 공적 정보 활용 중요성 증가"], "actions": ["거주 지역 교육청·지자체 주관 입시설명회 일정 확인 및 참석", "2028 수능 개편 내용(통합사회·과학, 수학 선택과목) 정확히 이해", "지역별 고교 선택과목 개설 현황 파악 후 우리 학교 상황 비교", "학원 정보와 공적 정보 교차 검증 후 맞춤 전략 수립"], "ctaHook": "강남구 입시설명회 못 가셨나요? 스코랩스에서 2028 대입 핵심 전략 1:1 맞춤 설명 들으세요.", "katok": "[SCO 입시 브리핑]\n\n강남구가 2028 수능 대비 입시설명회를 개최했습니다.\n\n지자체 주도 입시 지원이 확대되고 있지만,\n지역에 따라 정보 격차가 발생할 수 있습니다.\n\n2028 수능 개편 핵심 내용:\n- 통합사회·과학 도입\n- 수학 선택과목 변화\n\n우리 아이에게 맞는 전략,\n스코랩스에서 1:1 맞춤 설명 들으세요.\n\n📞 상담 신청: [링크]", "sms": "[SCO] 강남구 2028 수능 대비 입시설명회 개최! 우리 지역 대응 전략 확인 필수 →", "hashtags": ["2028수능", "입시설명회", "강남구", "지자체교육", "수능개편", "통합사회", "통합과학", "수학선택과목", "고교학점제", "입시전략", "교육격차", "교육특구", "고1학부모", "고2학부모", "대입정보", "입시컨설팅", "스코랩스", "맞춤전략", "지역교육", "입시트렌드"], "counseling": ["어머님, 강남구에서 2028 수능 대비 입시설명회를 열었다는 뉴스 보셨나요? 지자체가 직접 나서서 입시 지원에 힘쓰고 있습니다. 우리 지역도 이런 프로그램이 있는지 확인해보세요.", "2028 수능은 통합사회·과학 도입, 수학 선택과목 변화 등 큰 개편이 있습니다. 지역마다 해석과 대응 전략이 다를 수 있어서 공적 정보를 정확히 파악하는 게 중요해요.", "강남 같은 교육특구는 선제적으로 대응하는데, 타 지역과 정보 격차가 생길 수 있습니다. 학원 정보만 믿지 마시고 교육청·지자체 공식 자료도 꼭 확인하세요.", "스코에서는 2028 대입 개편 내용을 정확히 분석해서 우리 아이 상황에 맞춘 1:1 맞춤 전략을 제시해드립니다. 공적 정보와 현장 데이터를 모두 활용합니다.", "입시설명회 못 가셨다면 걱정 마세요. 스코랩스에서 핵심 내용 정리해서 1:1로 상담해드립니다. 지금 바로 신청하세요."], "card_titles": ["강남구, 2028 수능 대비 설명회 개최", "지자체 주도 입시 지원 확대", "2028 수능 개편 핵심 내용", "통합사회·과학 도입, 수학 변화", "지역별 정보 격차 주의", "공적 정보와 학원 정보 교차 검증", "우리 지역 대응 전략 확인하기", "스코랩스 1:1 맞춤 설명 신청"], "sco_view": "지자체 주도 입시설명회는 2028 대입 변화에 대한 공신력 있는 정보를 제공하지만, 지역 간 격차가 발생할 수 있습니다. 스코랩스는 공적 정보와 현장 데이터를 통합 분석해 개별 학생 맞춤 전략을 제시합니다. 단순 설명회 참석을 넘어 실질적 액션 플랜이 필요합니다.", "blogTitle": "강남구 2028 수능 대비 입시설명회 개최! 지자체 주도 입시 지원 확대, 우리 지역 전략은?", "blogSummary": "강남구가 2028 수능 대비 입시설명회를 개최하며 지자체 주도 입시 지원을 강화하고 있습니다. 2028 수능 개편 내용과 지역별 대응 전략을 정리했습니다.", "grades": {"중3": {"katok": "[SCO 중3 학부모님]\n\n강남구가 2028 수능 대비 입시설명회 개최!\n지자체도 입시 지원에 나섰습니다.\n\n우리 지역 교육청·지자체 프로그램 확인하고,\n고교 선택 전 2028 대입 변화 정확히 파악하세요.\n\n스코 중3 맞춤 상담으로 준비 시작 →", "actions": ["거주 지역 교육청·지자체 입시설명회 일정 확인", "2028 수능 개편 내용 이해 후 고교 선택에 반영", "지역별 고교 교육 인프라 비교 분석"]}, "고1": {"katok": "[SCO 고1 학부모님]\n\n강남구 2028 수능 대비 입시설명회 개최!\n지자체 주도 입시 지원 확대 중입니다.\n\n통합사회·과학, 수학 선택과목 변화 등\n2028 수능 개편 내용 정확히 이해하고\n선택과목 전략에 반영하세요.\n\n스코 1:1 맞춤 설명 신청 →", "actions": ["2028 수능 개편 내용(통합사회·과학, 수학 등) 정확히 파악", "선택과목 전략에 수능 변화 내용 반영", "거주 지역 교육청 주관 프로그램 적극 활용"]}, "고2": {"katok": "[SCO 고2 학부모님]\n\n2028 대입 첫 적용 학년,\n강남구가 맞춤형 입시설명회 개최했습니다.\n\n수능 개편 내용과 선택과목 전략,\n지금이라도 정확히 점검하세요.\n\n스코에서 2028 대입 핵심 정리해드립니다 →", "actions": ["2028 수능 개편 내용 최종 점검", "3학년 선택과목과 수능 과목 연계 전략 수립", "지자체·교육청 프로그램 적극 활용"]}, "고3": {"katok": "[SCO 고3 학부모님]\n\n2028 수능부터는 통합사회·과학 등 큰 변화!\n재수 고려 중이시라면 개편 내용 꼭 확인하세요.\n\n정시 지원 전략과 함께\n2028 대입 대비 종합 컨설팅 받으세요 →", "actions": ["2028 수능 개편 내용 파악 후 재수 전략 수립", "정시 지원 최종 점검", "N수 시 선택과목 재이수 필요 여부 판단"]}}}, "3": {"id": 3, "priority": "중요", "title": "[고교학점제] 수강신청 끝났는데 진로가 바뀌었다…고2 선택과목, 대학은 어떻게 볼까", "shortTitle": "고교학점제진로변경선택과목대학평가", "source": "교육을 비추다", "date": "2026-11-29", "year": "2028학년도", "target": "고1/고2/학부모", "areas": ["고교학점제", "선택과목", "학생부"], "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vMC1hZ2Zvc1ZGaTcyM3h6QmdlSW44TkhnM05CUHl5cl92RUh4U1hyRi03NHlBLXlFYTBpWE53cDhHZnZaVEVzV2ZIYk4wRXltNGx6T19lT3ZPTWxqU0NKU3c4MlltZw?oc=5", "hookBig": "고2 선택과목 신청 끝났는데 진로가 바뀌었다면?<br>대학은 선택과목 변경을 어떻게 평가할까요?<br>고교학점제 시대, 진로 변경도<br>전략이 필요합니다.", "hookLabel": "💡 학부모 고민 해결", "summary1": "고교학점제 시행으로 선택과목 신청 후 진로가 바뀐 경우 대학이 어떻게 평가하는지, 대응 전략은 무엇인지 현장 사례 중심 분석", "changeA": {"label": "CHANGE 1", "title": "진로 변경,<br>대학은 일관성보다 성장 평가", "desc": "대학은 선택과목 일관성보다 진로 변경 과정에서의 고민과 성장 스토리를 주목. 세특에 변경 이유와 새 목표 연계 활동 기록 필수."}, "changeB": {"label": "CHANGE 2", "title": "선택과목 변경 시<br>세특 전략이 핵심", "desc": "과목 자체보다 그 과목을 통해 무엇을 배우고 성장했는지가 중요. 진로 변경 후에도 기존 과목 활동을 새 전공과 연결하는 세특 작성 가능."}, "mythQ": "진로가 바뀌면 선택과목도 다 바꿔야 하는 거 아닌가요?", "mythA": "아닙니다. 대학은 선택과목의 일관성보다 그 과목에서 보여준 학습 태도와 성장을 평가합니다. 진로가 바뀌었다면 세특에서 '왜 바뀌었는지, 어떤 고민을 했는지, 새 목표와 어떻게 연결되는지'를 설득력 있게 보여주는 것이 핵심입니다. 과목 변경보다 스토리 연결이 중요합니다.", "impacts": ["고교학점제 시행으로 선택과목 신청 후 진로 변경 사례 증가", "대학은 일관성보다 진로 탐색 과정의 진정성과 성장 평가", "세특에 진로 변경 이유와 새 목표 연계 스토리 기록 필수", "과목 변경 없이도 세특으로 새 전공 연계성 증명 가능"], "actions": ["진로 변경 시 세특에 변경 이유와 고민 과정 솔직하게 기록", "기존 선택과목 활동도 새 전공과 연결하는 스토리 구성", "3학년 선택과목은 새 진로에 맞춰 재설계 (변경 가능하면)", "진로 변경이 단순 변심이 아닌 성장 과정임을 증명하는 활동 추가"], "ctaHook": "우리 아이 진로 바뀌었는데 선택과목은 그대로... 걱정되시나요? 스코에서 세특 연결 전략 1:1 컨설팅 받으세요.", "katok": "[SCO 고민 해결]\n\n고2 선택과목 신청 끝났는데 진로가 바뀌었다면?\n\n걱정 마세요.\n대학은 일관성보다 '성장 스토리'를 봅니다.\n\n핵심 전략:\n1. 세특에 진로 변경 이유 솔직하게 기록\n2. 기존 과목 활동도 새 전공과 연결\n3. 3학년 선택과목은 새 진로에 맞춰 재설계\n\n스코랩스가 맞춤형 세특 연결 전략 제시합니다.\n\n📞 상담 신청: [링크]", "sms": "[SCO] 선택과목 신청 후 진로 변경? 대학 평가 방식과 대응 전략 확인하세요 →", "hashtags": ["고교학점제", "선택과목", "진로변경", "세특전략", "학생부", "전공연계", "성장스토리", "대학평가", "고2학부모", "과목선택", "진로탐색", "입시전략", "스코랩스", "세특작성", "전공적합성", "학습태도", "고1고민", "진로설계", "대입컨설팅", "맞춤전략"], "counseling": ["어머님, '선택과목 신청 끝났는데 진로가 바뀌었다'는 고민 정말 많으시죠? 사실 고교학점제 시대에 흔한 일입니다. 걱정하지 마세요.", "대학은 선택과목의 일관성보다 그 과목에서 무엇을 배우고 어떻게 성장했는지를 봅니다. 진로가 바뀌었다면 오히려 그 과정을 솔직하게 보여주는 게 유리할 수 있어요.", "세특이 핵심입니다. '왜 진로가 바뀌었는지, 어떤 고민을 했는지, 기존 활동이 새 목표와 어떻게 연결되는지'를 스토리로 구성하세요. 단순 변심이 아닌 성장 과정임을 증명하는 겁니다.", "3학년 선택과목은 새 진로에 맞춰 재설계하세요. 학교에 따라 변경 가능한 경우도 있으니 확인해보시고, 불가능하다면 세특으로 승부해야 합니다.", "스코에서는 진로 변경 사례별 맞춤 세특 작성 전략과 3학년 선택과목 재설계를 함께 도와드립니다. 지금 바로 상담 신청하세요."], "card_titles": ["선택과목 신청 후 진로 변경, 어쩌죠?", "대학은 일관성보다 성장 평가", "진로 변경, 대학은 이렇게 본다", "세특에 변경 이유와 고민 기록", "기존 과목도 새 전공과 연결 가능", "3학년 선택과목 재설계 전략", "진로 변경을 성장 스토리로", "스코랩스 1:1 세특 연결 컨설팅"], "sco_view": "고교학점제 시대 진로 변경은 위기가 아닌 기회입니다. 스코랩스는 단순 과목 변경이 아닌 세특 스토리 연결 전략으로 진로 변경을 오히려 성장의 증거로 만듭니다. '학이 아닌 습, 성적이 아닌 완성도'의 철학으로 개별 맞춤 컨설팅을 제공합니다.", "blogTitle": "고교학점제 선택과목 신청 후 진로 변경? 대학 평가 방식과 세특 연결 전략 총정리", "blogSummary": "고2 선택과목 신청 후 진로가 바뀐 경우 대학은 어떻게 평가할까요? 일관성보다 성장 스토리를 중시하는 대학 평가 방식과 세특 연결 전략을 정리했습니다.", "grades": {"중3": {"katok": "[SCO 중3 학부모님]\n\n고교 입학 후 진로가 바뀔 수도 있죠.\n고교학점제 시대, 진로 변경은 흔한 일입니다.\n\n입학 전부터 '진로 탐색 과정'을 기록하는 습관 들이세요.\n대학은 일관성보다 성장을 봅니다.\n\n스코 중3 진로 설계 상담 신청 →", "actions": ["입학 전 진로 탐색 활동 기록 습관화", "고교 3년 선택과목 로드맵을 유연하게 설계", "진로 변경 가능성 고려한 과목 조합 구성"]}, "고1": {"katok": "[SCO 고1 학부모님]\n\n2학년 선택과목 신청 앞두고\n진로 고민 중이신가요?\n\n대학은 일관성보다 성장 과정을 봅니다.\n진로가 바뀌어도 세특 전략으로 충분히 대응 가능!\n\n스코 1:1 선택과목+세특 전략 상담 →", "actions": ["현재 진로 확신 여부 점검 후 선택과목 신청", "진로 변경 가능성 고려한 과목 조합 구성", "1학년 세특에 진로 탐색 과정 솔직하게 기록"]}, "고2": {"katok": "[SCO 고2 긴급]\n\n선택과목 신청 끝났는데 진로 바뀌셨나요?\n\n걱정 마세요! 세특 전략으로 충분히 만회 가능합니다.\n기존 과목 활동도 새 전공과 연결하는 스토리 구성,\n3학년 선택과목 재설계로 대응하세요.\n\n스코 긴급 컨설팅 신청 →", "actions": ["2학년 세특에 진로 변경 이유와 고민 과정 기록", "기존 선택과목 활동을 새 전공과 연결하는 스토리 구성", "3학년 선택과목은 새 진로에 맞춰 재설계"]}, "고3": {"katok": "[SCO 고3 학부모님]\n\n선택과목과 진로가 안 맞아도\n세특 완성도로 승부할 수 있습니다.\n\n수시 지원 전 학생부 최종 점검,\n진로 변경 스토리 설득력 있게 정리하세요.\n\n스코 학생부 최종 점검 상담 →", "actions": ["학생부 최종 점검 - 진로 변경 스토리 일관성 확인", "자소서·면접에서 진로 탐색 과정 설득력 있게 설명", "선택과목 불일치를 성장 과정으로 풀어내는 전략 수립"]}}}};
+const TODAY_STR = "2026-11-30";
+
+function downloadFile(filename, content, mime){
+  mime = mime || 'text/plain;charset=utf-8';
+  const blob = new Blob([content],{type:mime});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = filename;
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+}
+function openInNewTab(html){
+  const blob = new Blob([html],{type:'text/html;charset=utf-8'});
+  window.open(URL.createObjectURL(blob),'_blank');
+}
+
+function copyParentUrl(btn){
+  const url = btn.dataset.url;
+  navigator.clipboard.writeText(url).then(()=>{
+    const o=btn.textContent; btn.textContent='✅ 복사됨!'; setTimeout(()=>btn.textContent=o,1500);
+  });
+}
+function copyParentFullMsg(btn){
+  const url = btn.dataset.url;
+  const title = btn.dataset.title;
+  const txt = '[SCO 긴급 입시속보 - '+TODAY_STR+']\n\n'+title+'\n\n전체 내용 ▶ '+url+'\n\n- SCO 학습관리';
+  navigator.clipboard.writeText(txt).then(()=>{
+    const o=btn.textContent; btn.textContent='✅ 복사됨!'; setTimeout(()=>btn.textContent=o,1500);
+  });
+}
+
+function genCardsHTML(id){
+  const a = ARTICLES[id]; if(!a) return '<h1>데이터 없음</h1>';
+  const titles = a.card_titles || [];
+  const cards = [
+    {cls:'c1', label:a.hookLabel||'📢', main:a.hookBig||a.title, isHook:true},
+    {cls:'c2', label:'CHANGE 1', main:(a.changeA&&a.changeA.title)||'', sub:(a.changeA&&a.changeA.desc)||''},
+    {cls:'c3', label:'CHANGE 2', main:(a.changeB&&a.changeB.title)||'', sub:(a.changeB&&a.changeB.desc)||''},
+    {cls:'c4', label:'⚠️ 학부모 오해', main:a.mythQ||'', sub:a.mythA||''},
+    {cls:'c5', label:'💔 영향', list:a.impacts||[]},
+    {cls:'c6', label:'📋 할 일', list:a.actions||[]},
+    {cls:'c7', label:'💡 SCO 관점', main:a.ctaHook||a.sco_view||'', sub:'학이 아닌 습'},
+    {cls:'c8', label:'📩 무료 진단', main:'우리 아이 맞춤 진단', sub:'카카오톡 채널/DM/프로필 링크', isCta:true}
+  ];
+  return '<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><title>'+a.title+' 카드뉴스</title><style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:-apple-system,Pretendard,sans-serif;background:#e5e7eb;padding:20px}.cards{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(500px,1fr));gap:24px}.card{width:100%;aspect-ratio:1/1;border-radius:18px;padding:54px 48px;display:flex;flex-direction:column;justify-content:space-between;color:white;font-weight:700;position:relative;line-height:1.4}.num{position:absolute;top:20px;right:24px;font-size:13px;opacity:.6}.brand{position:absolute;bottom:24px;left:48px;font-size:12px;opacity:.7}.label{font-size:16px;font-weight:700;opacity:.85;margin-bottom:14px;letter-spacing:1px}.main{font-size:36px;font-weight:900;line-height:1.25}.hook{font-size:46px;font-weight:900;line-height:1.2}.sub{font-size:18px;line-height:1.5;font-weight:500;opacity:.9;margin-top:14px}.cta{font-size:42px;font-weight:900;color:#fbbf24}ul{padding-left:24px;margin-top:8px}li{font-size:24px;margin-bottom:8px;font-weight:600}.c1{background:linear-gradient(135deg,#0b1e3f,#1a3a6b)}.c2{background:linear-gradient(135deg,#b91c1c,#ea580c)}.c3{background:linear-gradient(135deg,#1a3a6b,#3b82f6)}.c4{background:linear-gradient(135deg,#b45309,#d97706)}.c5{background:linear-gradient(135deg,#7f1d1d,#dc2626)}.c6{background:linear-gradient(135deg,#064e3b,#059669)}.c7{background:linear-gradient(135deg,#0b1e3f,#1e293b)}.c8{background:linear-gradient(135deg,#0b1e3f,#ea580c)}</style></head><body><div class="cards">'+cards.map((c,i)=>{
+    let body='';
+    if(c.isHook) body='<div><div class="label">'+c.label+'</div><div class="hook">'+c.main+'</div></div>';
+    else if(c.isCta) body='<div><div class="label">'+c.label+'</div><div class="cta">'+c.main+'</div><div class="sub">'+c.sub+'</div></div>';
+    else if(c.list) body='<div><div class="label">'+c.label+'</div><ul>'+c.list.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>';
+    else body='<div><div class="label">'+c.label+'</div><div class="main">'+c.main+'</div>'+(c.sub?'<div class="sub">'+c.sub+'</div>':'')+'</div>';
+    return '<div class="card '+c.cls+'"><div class="num">'+(i+1)+'/8</div>'+body+'<div class="brand">SCO LABS</div></div>';
+  }).join('')+'</div></body></html>';
+}
+
+function genBlogHTML(id){
+  const a = ARTICLES[id]; if(!a) return '<h1>데이터 없음</h1>';
+  return '<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><title>'+(a.blogTitle||a.title)+'</title><style>body{font-family:-apple-system,Pretendard,sans-serif;background:#f7f8fa;line-height:1.8;padding:20px}.wrap{max-width:780px;margin:0 auto;background:white;border-radius:14px;overflow:hidden}.hd{background:linear-gradient(135deg,#0b1e3f,#1a3a6b);color:white;padding:48px 44px}.hd h1{font-size:28px;font-weight:800}.summary{background:#fff7ed;border-left:6px solid #ea580c;padding:20px 28px;color:#9a3412;font-weight:600}.body{padding:24px 44px}.body h2{font-size:20px;font-weight:800;color:#0b1e3f;margin:30px 0 14px;padding-left:14px;border-left:5px solid #0b1e3f}.body p{font-size:15px;color:#374151;margin-bottom:12px}.body ul{padding-left:26px;margin:10px 0}.cta{background:linear-gradient(135deg,#0b1e3f,#ea580c);color:white;padding:24px;border-radius:12px;margin:24px 0}.tags{background:#f3f4f6;padding:18px;border-radius:10px;margin:20px 0;font-size:13px;color:#6b7280}</style></head><body><div class="wrap"><div class="hd"><div style="opacity:.7;font-size:12px">📅 '+a.date+' · SCO LABS</div><h1>'+(a.blogTitle||a.title)+'</h1></div><div class="summary">'+(a.blogSummary||a.summary1||'')+'</div><div class="body"><h2>1. 무엇이 바뀌었나</h2><p>'+(a.summary1||'')+'</p><h2>2. 학부모 오해</h2><p><b>Q.</b> '+(a.mythQ||'')+'<br><b>A.</b> '+(a.mythA||'')+'</p><h2>3. 우리 아이 영향</h2><ul>'+((a.impacts||[]).map(x=>'<li>'+x+'</li>').join(''))+'</ul><h2>4. 지금 할 일</h2><ul>'+((a.actions||[]).map(x=>'<li><b>'+x+'</b></li>').join(''))+'</ul><h2>5. SCO 관점</h2><p>'+(a.sco_view||'')+'</p><div class="cta"><h3>💡 무료 입시 진단</h3><p>카카오톡 채널/DM/프로필 링크</p></div><div class="tags">'+((a.hashtags||[]).map(h=>'#'+h).join(' '))+'</div></div></div></body></html>';
+}
+
+function genGradesHTML(id){
+  const a = ARTICLES[id]; if(!a||!a.grades) return '<h1>학년별 데이터 없음</h1>';
+  const colors = {'중3':'#b91c1c','고1':'#ea580c','고2':'#1a3a6b','고3':'#7c3aed'};
+  return '<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><title>학년별 카톡</title><style>body{font-family:-apple-system,Pretendard,sans-serif;background:#f7f8fa;padding:20px;line-height:1.7}.wrap{max-width:1000px;margin:0 auto}.hd{background:linear-gradient(135deg,#0b1e3f,#1a3a6b);color:white;padding:32px;border-radius:14px;margin-bottom:24px}.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.card{background:white;border-radius:12px;padding:24px}.card h2{font-size:18px;font-weight:800;color:white;padding:6px 14px;border-radius:6px;display:inline-block;margin-bottom:14px}.katok{background:#fef3c7;border:1.5px dashed #f59e0b;border-radius:8px;padding:16px;font-size:13px;color:#78350f;white-space:pre-line}.actions{margin-top:14px}.actions ul{padding-left:18px}.actions li{font-size:13px;color:#374151;margin-bottom:4px}@media(max-width:700px){.cards{grid-template-columns:1fr}}</style></head><body><div class="wrap"><div class="hd"><h1 style="font-size:22px">학년별 맞춤 카톡 안내문</h1><div style="font-size:14px;opacity:.85;margin-top:6px">'+a.title+' · '+a.date+'</div></div><div class="cards">'+Object.keys(a.grades).map(g=>{const d=a.grades[g];return '<div class="card"><h2 style="background:'+(colors[g]||'#0b1e3f')+'">'+g+' 학부모용</h2><div class="katok">'+d.katok+'</div><div class="actions"><b>이 학년이 할 일</b><ul>'+((d.actions||[]).map(x=>'<li>'+x+'</li>').join(''))+'</ul></div></div>';}).join('')+'</div></div></body></html>';
+}
+
+function genCaptions(id){
+  const a = ARTICLES[id]; if(!a) return '';
+  return '=== SCO 콘텐츠 패키지 · '+a.date+' ===\n\n[인스타 캡션]\n'+(a.hookBig||'').replace(/<[^>]+>/g,' ')+'\n\n'+(a.summary1||'')+'\n\n📩 DM/프로필\n\n'+((a.hashtags||[]).map(h=>'#'+h).join(' '))+'\n\n[카톡 채널 발송]\n'+(a.katok||'')+'\n\n[SMS]\n'+(a.sms||'')+'\n\n[상담 멘트]\n'+((a.counseling||[]).map((m,i)=>(i+1)+'. "'+m+'"').join('\n\n'));
+}
+
+function genParentMessage(id){
+  const a = ARTICLES[id]; if(!a) return '';
+  return '📢 SCO 입시 브리핑\n━━━━━━━━━━━━━━━\n'+a.date+'\n\n🎯 오늘의 핵심\n《'+a.title+'》\n\n📌 NOW\n  ✓ '+(a.summary1||'')+'\n\n❓ FAQ\n  Q. '+(a.mythQ||'')+'\n  A. '+(a.mythA||'')+'\n\n💡 SCO의 답\n  '+(a.sco_view||'')+'\n\n━━━━━━━━━━━━━━━\n📩 무료 입시 진단\n   ▶ 카카오톡 채널 / DM\n━━━━━━━━━━━━━━━\n\nSCO Labs · '+(a.source||'');
+}
+
+function _wrapText(ctx,text,x,y,maxW,lh){const chars=text.split('');let line='',cy=y;for(let i=0;i<chars.length;i++){const t=line+chars[i];if(ctx.measureText(t).width>maxW&&line!==''){ctx.fillText(line,x,cy);line=chars[i];cy+=lh}else line=t}ctx.fillText(line,x,cy);return cy+lh}
+function _roundRect(ctx,x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath()}
+
+function drawParentCardCanvas(id){
+  const a=ARTICLES[id]; if(!a){alert('데이터 없음');return}
+  const canvas=document.getElementById('sco-export-canvas');
+  const ctx=canvas.getContext('2d'); const W=1080,H=1350,PAD=80;
+  const FONT='"Apple SD Gothic Neo","Pretendard",-apple-system,sans-serif';
+  const bg=ctx.createLinearGradient(0,0,0,H);
+  bg.addColorStop(0,'#0b1e3f');bg.addColorStop(.6,'#1e3a8a');bg.addColorStop(1,'#1a3a6b');
+  ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
+  ctx.fillStyle='rgba(255,255,255,.85)';ctx.font='800 22px '+FONT;ctx.fillText('SCO LABS',PAD,PAD+10);
+  ctx.fillStyle='rgba(255,255,255,.7)';ctx.font='600 24px '+FONT;ctx.textAlign='right';ctx.fillText(a.date||'',W-PAD,PAD+10);ctx.textAlign='left';
+  let y=160;
+  ctx.fillStyle='rgba(251,191,36,.25)';_roundRect(ctx,PAD,y,260,50,25);ctx.fill();
+  ctx.fillStyle='#fbbf24';ctx.font='800 22px '+FONT;ctx.fillText('📢 SCO 입시 브리핑',PAD+22,y+33);
+  y=260;ctx.fillStyle='#fff';ctx.font='900 46px '+FONT;
+  y=_wrapText(ctx,(a.title||'').slice(0,60),PAD,y+40,W-PAD*2,60);
+  y+=30;ctx.fillStyle='rgba(255,255,255,.2)';ctx.fillRect(PAD,y,W-PAD*2,2);
+  y+=40;ctx.fillStyle='#fbbf24';ctx.font='800 22px '+FONT;ctx.fillText('📌 NOW',PAD,y);
+  y+=40;ctx.fillStyle='rgba(255,255,255,.95)';ctx.font='500 26px '+FONT;
+  y=_wrapText(ctx,(a.summary1||'').slice(0,150),PAD,y,W-PAD*2,40);
+  y+=20;ctx.fillStyle='rgba(255,255,255,.08)';_roundRect(ctx,PAD,y,W-PAD*2,200,20);ctx.fill();
+  ctx.fillStyle='#fbbf24';ctx.font='700 22px '+FONT;ctx.fillText('❓ '+(a.mythQ||'').slice(0,35),PAD+30,y+45);
+  ctx.fillStyle='rgba(255,255,255,.95)';ctx.font='500 22px '+FONT;
+  _wrapText(ctx,'→ '+(a.mythA||'').slice(0,100),PAD+30,y+90,W-PAD*2-60,36);
+  y+=230;ctx.fillStyle='rgba(255,255,255,.2)';ctx.fillRect(PAD,y,W-PAD*2,2);
+  y+=40;ctx.fillStyle='#fbbf24';ctx.font='800 22px '+FONT;ctx.fillText('💡 SCO의 답',PAD,y);
+  y+=40;ctx.fillStyle='rgba(255,255,255,.95)';ctx.font='700 28px '+FONT;
+  _wrapText(ctx,'학(學)이 아닌 습(習). 매일 실행이 결국 이깁니다.',PAD,y,W-PAD*2,42);
+  const cY=H-220;
+  const cg=ctx.createLinearGradient(0,cY,W,cY+130);
+  cg.addColorStop(0,'#ea580c');cg.addColorStop(1,'#fbbf24');
+  ctx.fillStyle=cg;_roundRect(ctx,PAD,cY,W-PAD*2,130,20);ctx.fill();
+  ctx.fillStyle='#0b1e3f';ctx.font='900 32px '+FONT;ctx.textAlign='center';
+  ctx.fillText('📩 무료 입시 진단 신청',W/2,cY+50);
+  ctx.font='600 20px '+FONT;ctx.fillText('카카오톡 채널 / DM / 프로필 링크',W/2,cY+90);
+  ctx.fillStyle='rgba(255,255,255,.5)';ctx.font='700 16px '+FONT;ctx.fillText('S C O   L A B S',W/2,H-30);ctx.textAlign='left';
+  const link=document.createElement('a');
+  link.download='SCO_학부모카드_'+(a.date||'')+'_'+id+'.png';
+  link.href=canvas.toDataURL('image/png');
+  document.body.appendChild(link);link.click();document.body.removeChild(link);
+}
+
+function makeContent(id, type){
+  const a = ARTICLES[id]; if(!a){alert('기사 데이터 없음');return}
+  const safeTitle = (a.shortTitle||a.title||'').replace(/[\/\\:*?"<>|]/g,'').slice(0,30);
+  const base = 'SCO_'+a.date+'_'+id+'_'+safeTitle;
+  if(type==='cards'){
+    const h=genCardsHTML(id);downloadFile(base+'_카드뉴스.html',h,'text/html;charset=utf-8');openInNewTab(h);
+  } else if(type==='blog'){
+    const h=genBlogHTML(id);downloadFile(base+'_블로그.html',h,'text/html;charset=utf-8');openInNewTab(h);
+  } else if(type==='captions'){
+    downloadFile(base+'_캡션.txt',genCaptions(id),'text/plain;charset=utf-8');
+  } else if(type==='grades'){
+    const h=genGradesHTML(id);downloadFile(base+'_학년별카톡.html',h,'text/html;charset=utf-8');openInNewTab(h);
+  } else if(type==='parent'){
+    drawParentCardCanvas(id);
+    const text=genParentMessage(id);
+    navigator.clipboard.writeText(text).then(()=>alert('📲 학부모 발송 풀세트!\n✅ PNG 카드 다운로드\n✅ 텍스트 클립보드 복사\n→ 카톡 채널에 첨부+붙여넣기')).catch(()=>{});
+    downloadFile(base+'_학부모발송.txt',text,'text/plain;charset=utf-8');
+  } else if(type==='full'){
+    const c=genCardsHTML(id),b=genBlogHTML(id),g=genGradesHTML(id),t=genCaptions(id);
+    downloadFile(base+'_카드뉴스.html',c,'text/html;charset=utf-8');
+    setTimeout(()=>downloadFile(base+'_블로그.html',b,'text/html;charset=utf-8'),300);
+    setTimeout(()=>downloadFile(base+'_캡션.txt',t,'text/plain;charset=utf-8'),600);
+    setTimeout(()=>downloadFile(base+'_학년별카톡.html',g,'text/html;charset=utf-8'),900);
+    setTimeout(()=>openInNewTab(c),1200);
+    alert('🚀 풀패키지 4개 파일 다운로드 시작!');
+  }
+}
+</script></body></html>
