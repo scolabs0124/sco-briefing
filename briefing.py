@@ -67,10 +67,11 @@ def extract_json(text):
         text = text[start:end+1]
     return text
 
-def call_claude(client, prompt, max_tok=12000):
+def call_claude(client, prompt, max_tok=16000):
     msg = client.messages.create(model="claude-sonnet-5-5", max_tokens=max_tok,
         messages=[{"role": "user", "content": prompt}])
-    return msg.content[0].text
+    # Sonnet 5.5는 응답 앞에 thinking 블록을 붙이므로 text 블록만 모은다
+    return ''.join(b.text for b in msg.content if b.type == "text")
 
 def analyze(news_items):
     client = anthropic.Anthropic(api_key=os.environ['ANTHROPIC_API_KEY'])
