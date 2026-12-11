@@ -68,7 +68,7 @@ def extract_json(text):
     return text
 
 def call_claude(client, prompt, max_tok=12000):
-    msg = client.messages.create(model="claude-sonnet-4-5-20250929", max_tokens=max_tok,
+    msg = client.messages.create(model="claude-sonnet-5-5", max_tokens=max_tok,
         messages=[{"role": "user", "content": prompt}])
     return msg.content[0].text
 
